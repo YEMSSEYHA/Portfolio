@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  font-family: "Syne";
+}
+
+@theme{
+  --color-love: #8a92a8;
+  --color-accent: #00e5a0;
+  --color-bghome:#121a36;
+}
