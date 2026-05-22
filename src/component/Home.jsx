@@ -77,7 +77,7 @@ export default function Home() {
                         <div className="w-full h-full rounded-full overflow-hidden border-4 border-[#0a192f] bg-[#1e3a8a]">
                             {/* ប្តូរ src ទៅជា Link រូបភាពពិតប្រាកដរបស់អ្នក */}
                             <img
-                                src="/public/នក.jpg"
+                                src="./នក.jpg"
                                 alt="Seyha Yem"
                                 className="w-full h-full object-cover object-top"
                             />

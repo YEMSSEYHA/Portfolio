@@ -32,7 +32,7 @@ export default function About() {
                         <div className="w-full h-full rounded-full overflow-hidden border-2 border-blue-500/50 bg-slate-100">
                             {/* ប្តូរ src ទៅជា Link រូបភាពពិតប្រាកដរបស់អ្នក */}
                             <img
-                                src="/public/kk.jpg"
+                                src="/kk.jpg"
                                 alt="Yem Seyha"
                                 className="w-full h-full object-cover object-center"
                             />

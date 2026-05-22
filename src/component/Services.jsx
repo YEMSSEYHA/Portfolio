@@ -3,25 +3,25 @@ import React from 'react'
 export default function Project() {
     const projects = [
         {
-            image: '/public/Rectangle 21.jpg', // ជំនួសដោយរូបភាព Restaurant របស់អ្នក
+            image: '/Rectangle-21.jpg', // ជំនួសដោយរូបភាព Restaurant របស់អ្នក
             github: '#',
             demo: '#'
         },
         {
 
-            image: '/public/Rectangle 22.jpg', // ជំនួសដោយរូបភាព Delivery App របស់អ្នក
+            image: '/Rectangle-22.jpg', // ជំនួសដោយរូបភាព Delivery App របស់អ្នក
             github: '#',
             demo: '#'
         },
         {
 
-            image: '/public/Rectangle 23.jpg', // ជំនួសដោយរូបភាព Poster របស់អ្នក
+            image: '/Rectangle-23.jpg', // ជំនួសដោយរូបភាព Poster របស់អ្នក
             github: '#',
             demo: '#'
         },
         {
 
-            image: '/public/Temple.JPG', // ជំនួសដោយរូបភាពថតនៅអង្គរវត្ត
+            image: '/Temple.JPG', // ជំនួសដោយរូបភាពថតនៅអង្គរវត្ត
             github: '#',
             demo: '#'
         }

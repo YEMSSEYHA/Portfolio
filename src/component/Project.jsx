@@ -5,28 +5,28 @@ export default function Project() {
         {
             title: 'Restaurant Website',
             description: 'Responsive personal portfolio built with HTML, CSS, and JavaScript.',
-            image: '/public/3.jpg', // ជំនួសដោយរូបភាព Restaurant របស់អ្នក
+            image: '/3.jpg', // ជំនួសដោយរូបភាព Restaurant របស់អ្នក
             github: '#',
             demo: '#'
         },
         {
             title: 'Delivery App',
             description: 'Delivery App built with Figma (UX/UI).',
-            image: '/public/Pich-App.jpg', // ជំនួសដោយរូបភាព Delivery App របស់អ្នក
+            image: '/Pich-App.jpg', // ជំនួសដោយរូបភាព Delivery App របស់អ្នក
             github: '#',
             demo: '#'
         },
         {
             title: 'Posters',
             description: 'Posters built with Adobe Photoshop.',
-            image: '/public/ចម្រើនព្រះជន្មព្រះមហាក្សត្រ២០២៦.jpg', // ជំនួសដោយរូបភាព Poster របស់អ្នក
+            image: '/ចម្រើនព្រះជន្មព្រះមហាក្សត្រ២០២៦.jpg', // ជំនួសដោយរូបភាព Poster របស់អ្នក
             github: '#',
             demo: '#'
         },
         {
             title: 'Photo',
             description: 'Photos taken at Angkor Wat.',
-            image: '/public/DSC00160 1.jpg', // ជំនួសដោយរូបភាពថតនៅអង្គរវត្ត
+            image: '/DSC001601.jpg', // ជំនួសដោយរូបភាពថតនៅអង្គរវត្ត
             github: '#',
             demo: '#'
         }
